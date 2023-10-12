@@ -6,9 +6,9 @@ What You'll Find Here
 
 Foundations of Databases: We'll begin with the fundamentals, exploring the concepts of data modeling, normalization, and the significance of Database Management Systems (DBMS).
 
-SQL Demystified: I'll guide you through SQL, breaking down its complexities into easy-to-understand concepts. We'll start with the basics and gradually delve into advanced techniques like JOIN operations, subqueries, and more.
+In repository I'll guide you through SQL, breaking down its complexities into easy-to-understand concepts. We'll start with the basics and gradually delve into advanced techniques joins and pivots.
 
-Advanced SQL Mastery: Together, we'll unlock the full potential of SQL with advanced topics like window functions, stored procedures, and triggers. These skills will empower you to tackle real-world data challenges with confidence.
+Advanced SQL Mastery: Together, we'll unlock the full potential of SQL with advanced topics like window functions, stored procedures, functions and triggers. These skills will empower you to tackle real-world data challenges with confidence.
 
 The Art of Database Design: I'll share my insights on designing efficient, scalable databases. Topics include schema design, indexing, and optimization strategies to ensure your databases perform at their peak.
 
